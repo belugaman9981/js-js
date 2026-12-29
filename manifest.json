@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Lap Guard for Browser GP",
+  "version": "1.0.0",
+  "description": "Checks whether laps in Browser GP look driven by a bot. Reads the game only and sends nothing.",
+  "content_scripts": [
+    {
+      "matches": ["https://browsergp.com/*", "https://www.browsergp.com/*"],
+      "js": ["bots.js", "lapGuard.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
